@@ -1,26 +1,30 @@
-# 随打随学输入法 V26
+# 随打随学输入法
 
-**打中文，学英语｜拼音＋五笔输入法。** 中文照常输入，英语提示显示在浮窗中，不自动写入正文。本软件永久免费，无任何广告；觉得好用，欢迎推荐给朋友使用。
+**打中文，学英语｜拼音＋五笔输入法。** 中文照常上屏，英语显示在候选注释、词典浮窗或译文浮窗中。永久免费，无广告。
 
-本次调整手动句子翻译（默认按 `-`）的窗口逻辑：核对实际获得焦点的编辑器，处理跨进程嵌入窗口的启动；根据实际选区与句子快照判断是否保留浮窗，处理只有元数据刷新、选区和句子未变时的误关。真实光标、内容、焦点或安全状态变化时仍会关闭旧窗口。
+## 下载 V35
 
-已完成 x86／x64 原生组件交叉编译与静态核对。**本次没有进行 Windows 安装或应用实测，不能宣称 WPS、钉钉、微信、Word、QQ 等应用已经通过。** 句子读取仍须通过安全检查；缺少必要安全信息的自绘输入区仍可能不支持。本次没有把未知安全状态直接视为普通文本。
+适用于 Windows 10／11 64 位。下载一个 EXE 即可安装，内含引擎、词库、英语数据和必要的运行组件。
 
-词库、内容规则、英语数据和默认设置未改。安装完成页“打开设置与使用引导”仍默认勾选。
+- [国内下载（CNB）](https://cnb.cool/sdsxen/suidasuixue-ime/-/releases/download/v35/SuiDaSuiXue-IME-v35-Setup.exe)
+- [备用下载（GitHub）](https://github.com/sdsxen/suidasuixue-ime/releases/download/v35/SuiDaSuiXue-IME-v35-Setup.exe)
+- [GitHub 最新发布与版本说明](https://github.com/sdsxen/suidasuixue-ime/releases/latest)
+- [官方网站与使用演示](https://www.sdsxen.cn/)
 
-普通用户只需下载一个 EXE，所需引擎、词库、英语数据及运行组件已包含。
+安装文件 `SuiDaSuiXue-IME-v35-Setup.exe`，694,834,934 字节（约 663 MiB）。
 
-- [国内下载（CNB）](https://cnb.cool/sdsxen/suidasuixue-ime/-/releases/download/v26/SuiDaSuiXue-IME-v26-Setup.exe)
-- [备用下载（GitHub）](https://github.com/sdsxen/suidasuixue-ime/releases/download/v26/SuiDaSuiXue-IME-v26-Setup.exe)
-- [版本说明与验证范围](https://cnb.cool/sdsxen/suidasuixue-ime/-/releases/tag/v26)
-- [官方网站](https://www.sdsxen.cn/)
+SHA-256 `1153c1b0d17d48780ab5b65b877452b20b413bb7c067d8177e2ffd64e5ec09cf`
 
-完整英语功能面向 Windows 10／11 64位；包内含 x86／x64 输入组件，不代表 Windows 7、32位系统或所有应用均已兼容。安装包未代码签名，钉钉或安全软件解除拦截尚未验证。
+## V35 更新
 
-在准备使用的 Windows 账户中双击安装并按向导授权，不擅自改默认输入法。请使用本产品卸载入口，个人数据按设计保留。输入、翻译和发音在本机处理，不上传正文；仅打开设置时读取官网联系内容，失败使用内置信息，成功读取次数可汇总统计，不代表独立使用人数。第三方署名、许可证及对应组件源码获取说明随包保留。
+- 设置底部显示当前安装版本与官网最新版本。点击「最新版本」可打开官网下载区。
+- 改进分段识词、按减号翻译及随打随译。分开输入「人工」和「智能」时，词典可以显示「人工智能」的完整释义。
+- 微信、记事本、Word 和 WPS 文字做过上述功能的专项测试，QQ 和钉钉也做过手动测试。最终安装包已完成解包校验。
 
-文件：`SuiDaSuiXue-IME-v26-Setup.exe`，694,794,375 字节（约 663 MiB）。
+## 安装与使用
 
-SHA-256：`33c9ac18f86b7414c9738f45865449bf6f80a7c94fee8930fc534a02fa9517bf`
+在准备使用输入法的 Windows 账户中双击 EXE 并按向导操作。安装包未签名，安全软件的放行情况因环境而异。词语词典浮窗默认开启，候选英文和随打随译可在设置中开启。
 
-联系作者：sdsxen@163.com
+中文输入、词典、翻译与发音在本机处理。打开设置时，软件通过官网读取联系信息和最新版本。官网启用统计时，汇总成功联网打开设置的次数，并用电脑名的摘要进行设备去重。第三方署名和许可证随安装包提供。
+
+联系作者 `sdsxen@163.com`
